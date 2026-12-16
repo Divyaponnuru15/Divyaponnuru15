@@ -1,11 +1,7 @@
 
-<p align="center">
-  <img src="./profile-banner.png" width="100%" alt="Profile Banner"/>
-</p>
-
 <h1 align="center">Hi, I'm Divya Ponnuru 👋</h1>
 
-<h3 align="center">Python Backend Developer | AI Application Developer</h3>
+<h2 align="center">Python Backend Developer | AI Application Developer</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/divya-ponnuru-8453b2389/">
@@ -25,7 +21,7 @@
 
 BCA graduate currently pursuing a Master of Computer Applications (MCA), focused on building Python-based backend applications and AI-powered software solutions.
 
-- 🎓 BCA Graduate — CGPA: 9.06/10
+- 🎓 BCA Graduate — CGPA: 9.06/10 (2023–2026)
 - 🎓 MCA Student — 2026–2028
 - 💻 Building backend applications using Python, Flask and Django.
 - 🤖 Integrating AI APIs into practical web applications.
@@ -33,11 +29,11 @@ BCA graduate currently pursuing a Master of Computer Applications (MCA), focused
 
 ## 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,flask,django,html,css,js,mysql,supabase,git,github,vscode&perline=11" alt="Python, Flask, Django, HTML, CSS, JavaScript, MySQL, Supabase, Git, GitHub and VS Code"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,flask,django,html,css,js,mysql,supabase,git,github,vscode&perline=11" alt="Tech Stack"/>
 </p>
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat&logo=googlegemini&logoColor=white" alt="Gemini API"/>
   <img src="https://img.shields.io/badge/Groq_API-F55036?style=flat" alt="Groq API"/>
   <img src="https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black" alt="Render"/>
