@@ -1,9 +1,13 @@
 
-# Hi, I'm Divya Ponnuru 👋
+<p align="center">
+  <img src="./profile-banner.png" width="100%" alt="Profile Banner"/>
+</p>
 
-### Python Backend Developer | AI Application Developer
+<h1 align="center">Hi, I'm Divya Ponnuru 👋</h1>
 
-<p align="left">
+<h3 align="center">Python Backend Developer | AI Application Developer</h3>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/divya-ponnuru-8453b2389/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -19,12 +23,12 @@
 
 ## 👩‍💻 About Me
 
-BCA graduate currently pursuing a Master of Computer Applications (MCA), with a focus on Python backend development and AI-powered application development.
+BCA graduate currently pursuing a Master of Computer Applications (MCA), focused on building Python-based backend applications and AI-powered software solutions.
 
 - 🎓 BCA Graduate — CGPA: 9.06/10
 - 🎓 MCA Student — 2026–2028
-- 💻 Building Python-based backend systems and web applications.
-- 🤖 Integrating AI capabilities into practical software solutions.
+- 💻 Building backend applications using Python, Flask and Django.
+- 🤖 Integrating AI APIs into practical web applications.
 - 📍 Hyderabad, India
 
 ## 🛠️ Tech Stack
@@ -41,20 +45,29 @@ BCA graduate currently pursuing a Master of Computer Applications (MCA), with a 
 
 ## 🚀 Featured Projects
 
-**AI Crop Advisor**  
-AI-powered crop recommendation system that provides suggestions based on soil, season, and water conditions.
+### 🌱 AI Crop Advisor
 
-**Intervo**  
-AI-powered resume analysis platform featuring ATS evaluation, job description matching, and resume optimization.
+AI-powered crop recommendation system that provides suggestions based on soil, season and water conditions.
 
-**CareerGPS**  
+### 📄 Intervo
+
+AI-powered resume analysis platform featuring ATS evaluation, job description matching and resume optimization.
+
+### 🎯 CareerGPS
+
 AI-powered career guidance platform that helps users explore career opportunities and create personalized career roadmaps.
 
 ## 📊 GitHub Statistics
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Divyaponnuru15&show_icons=true&hide_border=true&theme=default" height="160" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divyaponnuru15&layout=compact&hide_border=true&theme=default" height="160" alt="Top Languages"/>
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Divyaponnuru15&show_icons=true&hide_border=true&theme=default" alt="GitHub Stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divyaponnuru15&layout=compact&hide_border=true&theme=default" alt="Top Languages"/>
+</p>
+
+## 📌 Activity & Contributions
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Divyaponnuru15&hide_border=true&theme=default" alt="GitHub Contribution Streak"/>
 </p>
 
 ---
